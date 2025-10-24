@@ -1,2 +1,2 @@
-# Example1
-An example to show you where you can upload your code on this space!
+# How to use this program
+Compile the code and then follow the instructions in the terminal or command prompt!
